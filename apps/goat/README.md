@@ -19,12 +19,12 @@ in the source tree.
 
 Fleet pins the worker in the `third_party/bitvm-node` Git submodule. It tracks
 `dev` of `GOATNetwork/bitvm-node` and is pinned at
-`d5dae9e97a322a84db83f47e1794a2f1899d9721`.
+`06a5c0159df2d94c66c72f1e8696365521c96aee`.
 
 For an existing checkout, run `git submodule sync -- third_party/bitvm-node` to update the
 local URL. Initialize or update it with `git submodule update --init third_party/bitvm-node`.
 Deployment and packaging use the committed pin; never use `git submodule update --remote`.
-Host and guests use Ziren `a4d47079b45eecb244adc27ffa3daaac57de523b`.
+Host and guests use Ziren `c9988a098d92bc55a85ca9307c470d1f97be3337`.
 
 ## App identity
 
